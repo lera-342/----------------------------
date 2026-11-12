@@ -1,0 +1,161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="Хранилище basegModel" Provider="Npgsql" ProviderManifestToken="16.13" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="client">
+          <Key>
+            <PropertyRef Name="client_id" />
+          </Key>
+          <Property Name="client_id" Type="int4" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="full_name" Type="varchar" MaxLength="150" Nullable="false" />
+          <Property Name="birth_date" Type="date" Nullable="false" />
+          <Property Name="contacts" Type="varchar" MaxLength="200" Nullable="false" />
+          <Property Name="gender" Type="bpchar" MaxLength="1" />
+        </EntityType>
+        <EntityType Name="subscription">
+          <Key>
+            <PropertyRef Name="subscription_id" />
+          </Key>
+          <Property Name="subscription_id" Type="int4" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="client_id" Type="int4" Nullable="false" />
+          <Property Name="purchase_date" Type="date" Nullable="false" />
+          <Property Name="validity_period" Type="date" Nullable="false" />
+          <Property Name="discount" Type="numeric" Precision="5" Scale="2" />
+          <Property Name="cost" Type="numeric" Precision="10" Scale="2" />
+          <Property Name="total_class" Type="int4" />
+          <Property Name="remaining_class" Type="int4" />
+          <Property Name="final_cost" Type="numeric" Precision="10" Scale="2" />
+          <Property Name="social_discount" Type="numeric" Precision="5" Scale="2" />
+        </EntityType>
+        <Association Name="subscription_client_id_fkey">
+          <End Role="client" Type="Self.client" Multiplicity="1" />
+          <End Role="subscription" Type="Self.subscription" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="client">
+              <PropertyRef Name="client_id" />
+            </Principal>
+            <Dependent Role="subscription">
+              <PropertyRef Name="client_id" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="Хранилище basegModelContainer">
+          <EntitySet Name="client" EntityType="Self.client" Schema="public" store:Type="Tables" />
+          <EntitySet Name="subscription" EntityType="Self.subscription" Schema="public" store:Type="Tables" />
+          <AssociationSet Name="subscription_client_id_fkey" Association="Self.subscription_client_id_fkey">
+            <End Role="client" EntitySet="client" />
+            <End Role="subscription" EntitySet="subscription" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="basegModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="client">
+          <Key>
+            <PropertyRef Name="client_id" />
+          </Key>
+          <Property Name="client_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="full_name" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="birth_date" Type="DateTime" Precision="0" Nullable="false" />
+          <Property Name="contacts" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="gender" Type="String" MaxLength="1" FixedLength="true" Unicode="true" />
+          <NavigationProperty Name="subscription" Relationship="Self.subscription_client_id_fkey" FromRole="client" ToRole="subscription" />
+        </EntityType>
+        <EntityType Name="subscription">
+          <Key>
+            <PropertyRef Name="subscription_id" />
+          </Key>
+          <Property Name="subscription_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="client_id" Type="Int32" Nullable="false" />
+          <Property Name="purchase_date" Type="DateTime" Precision="0" Nullable="false" />
+          <Property Name="validity_period" Type="DateTime" Precision="0" Nullable="false" />
+          <Property Name="discount" Type="Decimal" Precision="5" Scale="2" />
+          <Property Name="cost" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="total_class" Type="Int32" />
+          <Property Name="remaining_class" Type="Int32" />
+          <Property Name="final_cost" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="social_discount" Type="Decimal" Precision="5" Scale="2" />
+          <NavigationProperty Name="client" Relationship="Self.subscription_client_id_fkey" FromRole="subscription" ToRole="client" />
+        </EntityType>
+        <Association Name="subscription_client_id_fkey">
+          <End Role="client" Type="Self.client" Multiplicity="1" />
+          <End Role="subscription" Type="Self.subscription" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="client">
+              <PropertyRef Name="client_id" />
+            </Principal>
+            <Dependent Role="subscription">
+              <PropertyRef Name="client_id" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="basegEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="client" EntityType="Self.client" />
+          <EntitySet Name="subscription" EntityType="Self.subscription" />
+          <AssociationSet Name="subscription_client_id_fkey" Association="Self.subscription_client_id_fkey">
+            <End Role="client" EntitySet="client" />
+            <End Role="subscription" EntitySet="subscription" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Хранилище basegModelContainer" CdmEntityContainer="basegEntities">
+          <EntitySetMapping Name="client">
+            <EntityTypeMapping TypeName="basegModel.client">
+              <MappingFragment StoreEntitySet="client">
+                <ScalarProperty Name="client_id" ColumnName="client_id" />
+                <ScalarProperty Name="full_name" ColumnName="full_name" />
+                <ScalarProperty Name="birth_date" ColumnName="birth_date" />
+                <ScalarProperty Name="contacts" ColumnName="contacts" />
+                <ScalarProperty Name="gender" ColumnName="gender" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="subscription">
+            <EntityTypeMapping TypeName="basegModel.subscription">
+              <MappingFragment StoreEntitySet="subscription">
+                <ScalarProperty Name="subscription_id" ColumnName="subscription_id" />
+                <ScalarProperty Name="client_id" ColumnName="client_id" />
+                <ScalarProperty Name="purchase_date" ColumnName="purchase_date" />
+                <ScalarProperty Name="validity_period" ColumnName="validity_period" />
+                <ScalarProperty Name="discount" ColumnName="discount" />
+                <ScalarProperty Name="cost" ColumnName="cost" />
+                <ScalarProperty Name="total_class" ColumnName="total_class" />
+                <ScalarProperty Name="remaining_class" ColumnName="remaining_class" />
+                <ScalarProperty Name="final_cost" ColumnName="final_cost" />
+                <ScalarProperty Name="social_discount" ColumnName="social_discount" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Нет" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

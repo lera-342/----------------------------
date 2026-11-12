@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\obj\Debug\Interfaces.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\obj\Debug\Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\bin\Debug\Interfaces.dll
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\bin\Debug\Interfaces.pdb
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\bin\Debug\Domain.dll
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\bin\Debug\Domain.pdb
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\obj\Debug\Interfaces.csproj.Up2Date
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\obj\Debug\Interfaces.dll
+C:\Users\user\Desktop\WindowsFormsApp4\Interfaces\obj\Debug\Interfaces.pdb
