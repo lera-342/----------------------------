@@ -1,4 +1,4 @@
-using System;
+
 using System.Data;
 using System.Configuration; 
 using System.Windows.Forms;
@@ -59,10 +59,10 @@ namespace WinFormsApp1
             {
                 conn.Open();
                 string sql = @"SELECT 
-                          s.subscription_id AS ""ID Абонемента"", 
-                          c.full_name AS ""ФИО Клиента"", 
-                          s.purchase_date AS ""Дата начала"", 
-                          s.validity_period AS ""Дата окончания""
+                          s.subscription_id AS ""ID пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ"", 
+                          c.full_name AS ""пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ"", 
+                          s.purchase_date AS ""пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ"", 
+                          s.validity_period AS ""пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ""
                        FROM subscription s
                        JOIN client c ON s.client_id = c.client_id
                        WHERE c.full_name ILIKE @name";
@@ -102,7 +102,7 @@ namespace WinFormsApp1
 
         }
 
-        private void dataGriФdView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        private void dataGriпїЅdView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
         }
@@ -134,3 +134,4 @@ namespace WinFormsApp1
         }
     }
 }
+
