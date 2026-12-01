@@ -1,0 +1,67 @@
+2026-11-28 19:19:12.712: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:19:12.712: [INFO] Profiles total count: 1
+2026-11-28 19:19:12.712: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=null
+2026-11-28 19:19:12.712: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:19:12.712: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 19:19:12.712: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 19:19:12.712: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 19:19:12.712: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:19:18.976: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:19:53.501: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:19:53.501: [INFO] Profiles total count: 1
+2026-11-28 19:19:53.501: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=null
+2026-11-28 19:19:53.501: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:19:53.501: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 19:19:53.501: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 19:19:53.501: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 19:19:53.501: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:20:05.605: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:21:54.841: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:21:54.841: [INFO] Profiles total count: 1
+2026-11-28 19:21:54.841: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=null
+2026-11-28 19:21:54.841: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:21:54.841: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 19:21:54.841: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 19:21:54.841: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 19:21:54.841: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:22:16.137: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:42:11.156: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:42:11.156: [INFO] Profiles total count: 1
+2026-11-28 19:42:11.156: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-11-28T19:22:11.034Z
+2026-11-28 19:42:11.156: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-11-28 19:42:11.156: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-11-28T19:22:11.034Z
+2026-11-28 19:42:11.156: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 19:42:11.156: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 19:42:11.156: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 19:42:11.156: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 19:42:25.146: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 17:52:14.243: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-12-01 17:52:14.243: [INFO] Profiles total count: 1
+2026-12-01 17:52:14.243: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-11-28T19:22:11.034Z
+2026-12-01 17:52:14.243: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-12-01 17:52:14.243: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-11-28T19:22:11.034Z
+2026-12-01 17:52:14.243: [INFO] OnDoneLoading sync enabled: 0
+2026-12-01 17:52:14.243: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-01 17:52:14.243: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-01 17:52:14.243: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 17:52:43.286: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 18:11:30.652: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-12-01 18:11:30.652: [INFO] Profiles total count: 1
+2026-12-01 18:11:30.652: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-12-01T17:52:28.155Z
+2026-12-01 18:11:30.652: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-12-01 18:11:30.652: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-12-01T17:52:28.155Z
+2026-12-01 18:11:30.652: [INFO] OnDoneLoading sync enabled: 0
+2026-12-01 18:11:30.652: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-01 18:11:30.652: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-01 18:11:30.652: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 18:12:03.914: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 18:21:00.471: [INFO] CurrentProfilePath: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-12-01 18:21:00.471: [INFO] Profiles total count: 1
+2026-12-01 18:21:00.471: [INFO] Profile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-12-01T17:52:28.155Z
+2026-12-01 18:21:00.471: [INFO] LastUsedProfileDir: C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default
+2026-12-01 18:21:00.471: [INFO] MostRecentlyActiveProfile: name=Профиль 1 path=C:\Users\user\Desktop\WpfApp2\WpfApp2\bin\Debug\net8.0-windows\WpfApp2.exe.WebView2\EBWebView\Default lastActive=2026-12-01T17:52:28.155Z
+2026-12-01 18:21:00.471: [INFO] OnDoneLoading sync enabled: 0
+2026-12-01 18:21:00.471: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-01 18:21:00.471: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-01 18:21:00.471: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 18:21:05.121: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
