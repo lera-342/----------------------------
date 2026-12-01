@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Cache and temporary files
+*.cache
+*.db
+*.vsidx
+DocumentLayout.json
+DocumentLayout.backup.json
+*.bin
+*.pdb
