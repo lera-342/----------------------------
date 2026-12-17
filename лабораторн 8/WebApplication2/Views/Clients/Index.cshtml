@@ -1,0 +1,64 @@
+﻿@model IEnumerable<Interfaces.clientdto>//сюда идет clients и внутри HTML-файла переменная Model это clients
+
+@{
+    ViewData["Title"] = "Список клиентов";
+}
+
+<h1>Список клиентов</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Добавить клиента</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.fullname)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.birthdate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.contact)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.gender)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {//вместо DisplayFor подставляем клиента 
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.fullname)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.birthdate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.contact)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.gender)
+            </td>
+            <td>
+                @Html.ActionLink("Изменить", "Edit", new { id = item.id }) |
+                
+                @Html.ActionLink("Удалить", "Delete", new { id = item.id }) 
+@*                 <form asp-action="Delete" asp-route-id="@item.id" method="post" style="display:inline;">
+    <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Удалить клиента?');">
+        Удалить
+    </button>
+</form> *@
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

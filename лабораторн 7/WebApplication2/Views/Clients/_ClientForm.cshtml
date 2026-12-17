@@ -1,0 +1,29 @@
+﻿@model Interfaces.clientdto
+
+<div class="form-group">
+    <label asp-for="fullname" class="control-label"></label>
+    <input asp-for="fullname" class="form-control" />
+    <span asp-validation-for="fullname" class="text-danger"></span>
+</div>
+
+<div class="form-group">
+    <label asp-for="birthdate" class="control-label"></label>
+    <input asp-for="birthdate" type="date" class="form-control" />
+    <span asp-validation-for="birthdate" class="text-danger"></span>
+</div>
+
+<div class="form-group">
+    <label asp-for="contact" class="control-label"></label>
+    <input asp-for="contact" class="form-control" />
+    <span asp-validation-for="contact" class="text-danger"></span>
+</div>
+
+<div class="form-group">
+    <label asp-for="gender" class="control-label"></label>
+     <select asp-for="gender" class="form-control">
+        <option value="">-- Выберите пол --</option>
+        <option value="M">Мужской</option>
+        <option value="W">Женский</option>
+    </select>
+    <span asp-validation-for="gender" class="text-danger"></span>
+</div>

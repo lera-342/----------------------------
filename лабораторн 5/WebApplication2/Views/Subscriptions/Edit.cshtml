@@ -1,0 +1,66 @@
+﻿@model Interfaces.subscriptiondto
+
+@{
+    ViewData["Title"] = "Редактировать абонемент";
+    ViewBag.ButtonTitle = "Изменить";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <!-- Вставляем нашу общую форму -->
+            @Html.Partial("_SubscriptionForm", Model)
+
+            <div class="form-group" style="margin-top: 10px;">
+                <input type="submit" value="@ViewBag.ButtonTitle" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Вернуться к списку</a>
+</div>
+
+@section Scripts {
+    <script>
+    $(document).ready(function () {
+        $("#btnCalculate").click(function () {
+            // Получаем значения
+            var cost = $("#costInput").val();
+            var totalClass = $("#totalClassInput").val();
+            var clientId = $("#clientSelect").val();
+
+            // Выводим в консоль браузера для отладки (F12 -> Console)
+            console.log("cost:", cost, "totalClass:", totalClass, "clientId:", clientId);
+
+            // Проверка
+            if (!cost || !totalClass || !clientId) {
+                alert("Заполните стоимость, количество занятий и выберите клиента!");
+                return;
+            }
+
+            // AJAX запрос
+            $.ajax({
+                url: '/Subscriptions/CalculatePrice',
+                type: 'POST',
+                data: { cost: cost, totalClass: totalClass, clientId: clientId },
+                success: function (result) {
+                    if (result.success) {
+                        $("#finalCostInput").val(result.finalCost.toFixed(2));
+                    } else {
+                        alert("Сервер вернул ошибку.");
+                    }
+                },
+                error: function (xhr, status, error) {
+                    alert("Ошибка AJAX: " + error);
+                }
+            });
+        });
+    });
+</script>
+}

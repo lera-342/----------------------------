@@ -1,0 +1,61 @@
+﻿@model Interfaces.subscriptiondto
+
+@{
+    
+    ViewBag.Title = "Добавить новый абонемент";
+    ViewBag.ButtonTitle = "Добавить"; 
+}
+
+<h2>@ViewBag.Title</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            
+            @Html.Partial("_SubscriptionForm", Model)
+            
+            <div class="form-group" style="margin-top: 10px;">
+               
+                <input type="submit" value="@ViewBag.ButtonTitle" class="btn btn-success" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    
+    <!-- ВСТАВЛЯЕМ СКРИПТ СЮДА -->
+    <script>
+        $(document).ready(function () {
+            $("#btnCalculate").click(function () {
+                var cost = $("#costInput").val();
+                var totalClass = $("#totalClassInput").val();
+                var clientId = $("#clientSelect").val();
+
+                if (!cost || !totalClass || !clientId) {
+                    alert("Заполните стоимость, количество занятий и выберите клиента!");
+                    return;
+                }
+
+                $.ajax({
+                    url: '/Subscriptions/CalculatePrice',
+                    type: 'POST',
+                    data: { cost: cost, totalClass: totalClass, clientId: clientId },
+                    success: function (result) {
+                        if (result.success) {
+                            $("#finalCostInput").val(result.finalCost.toFixed(2));
+                        }
+                    },
+                    error: function () {
+                        alert("Ошибка при расчете стоимости.");
+                    }
+                });
+            });
+        });
+    </script>
+}
+

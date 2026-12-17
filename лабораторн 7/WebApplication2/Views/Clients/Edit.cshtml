@@ -1,0 +1,25 @@
+﻿@model Interfaces.clientdto
+
+@{
+    ViewBag.Title = "Изменить данные клиента";
+    ViewBag.ButtonTitle = "Изменить"; // Передаем ДРУГОЙ текст для кнопки
+}
+
+<h2>@ViewBag.Title</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <!-- Вставляем ТУ ЖЕ САМУЮ общую форму -->
+            @Html.Partial("_ClientForm", Model)
+            
+            <div class="form-group" style="margin-top: 10px;">
+                <input type="submit" value="@ViewBag.ButtonTitle" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Вернуться к списку</a>
+</div>

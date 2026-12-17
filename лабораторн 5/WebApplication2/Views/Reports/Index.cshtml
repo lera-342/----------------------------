@@ -1,0 +1,34 @@
+﻿@model IEnumerable<Interfaces.ReportModel>
+@{
+    ViewData["Title"] = "Клиенты с суммой > 5000";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID Клиента</th>
+            <th>ФИО Клиента</th>
+            <th>Кол-во абонементов</th>
+            <th>Общая сумма</th>
+            <th>Первый абонемент</th>
+            <th>Последний абонемент</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            // Используем dynamic, так как метод возвращает List<object> с анонимными типами
+            dynamic row = item;
+            <tr>
+                <td>@row.ID_клиента</td>
+                <td>@row.ФИО_клиента</td>
+                <td>@row.Количество_абонементов</td>
+                <td>@row.Общая_сумма</td>
+                <td>@row.Первый_абонемент?.ToShortDateString()</td>
+                <td>@row.Последний_абонемент?.ToShortDateString()</td>
+            </tr>
+        }
+    </tbody>
+</table>

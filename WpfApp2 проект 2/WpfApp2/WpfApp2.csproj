@@ -1,0 +1,64 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\kaktus.png" />
+    <None Remove="Images\kaktus_top.png" />
+    <None Remove="Images\monstera.jpg" />
+    <None Remove="Images\monstera_constructor.png" />
+    <None Remove="Images\pot_fioletovyu.png" />
+    <None Remove="Images\singonium.jpeg" />
+    <None Remove="Images\singonium_constructor.png" />
+    <None Remove="Images\white_ceramic.jpg" />
+    <None Remove="photo_2.png" />
+    <None Remove="shopping-cart %281%29.png" />
+    <None Remove="user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes" Version="5.4.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.11">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+    <PackageReference Include="Ninject" Version="3.3.6" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BLL\BLL.csproj" />
+    <ProjectReference Include="..\Interfaces\Interfaces.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\kaktus.png" />
+    <Resource Include="Images\kaktus_top.png" />
+    <Resource Include="Images\monstera.jpg" />
+    <Resource Include="Images\monstera_constructor.png" />
+    <Resource Include="Images\pot_fioletovyu.png" />
+    <Resource Include="Images\singonium.jpeg" />
+    <Resource Include="Images\singonium_constructor.png" />
+    <Resource Include="Images\white_ceramic.jpg" />
+    <Resource Include="photo_2.png" />
+    <Resource Include="shopping-cart (1).png" />
+    <Resource Include="user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="map.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

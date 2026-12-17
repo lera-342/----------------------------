@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Расчет социальной скидки";
+}
+
+
+
+<!-- ФОРМА ДЛЯ ВЫБОРА КЛИЕНТА -->
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="SocialDiscount" method="post">
+            <div class="form-group">
+                <label>Выберите клиента:</label>
+                <!-- Выпадающий список клиентов -->
+                <select name="clientId" class="form-control" asp-items="ViewBag.Clients">
+                    <option value="">-- Выберите --</option>
+                </select>
+            </div>
+            <div class="form-group" style="margin-top: 10px;">
+                <input type="submit" value="Найти" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<hr />
+
+<!-- РЕЗУЛЬТАТ ОТЧЕТА (показывается только если мы нажали кнопку) -->
+@if (ViewBag.Discount != null)
+{
+    <div class="alert alert-success">
+        <h4>Результат:</h4>
+        <p>Клиент с ID: <strong>@ViewBag.SelectedClientId</strong></p>
+        <p>Размер социальной скидки: <strong>@ViewBag.Discount %</strong></p>
+    </div>
+}
