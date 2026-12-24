@@ -1,0 +1,55 @@
+﻿<Page x:Class="WpfApp2.HomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Главная"
+      Background="#FFFCF9F9">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24,16">
+
+            <TextBlock Text="Главная"
+                       FontSize="26" FontWeight="Bold"
+                       Foreground="#174C0C" Margin="0,0,0,8"/>
+
+            <TextBlock Text="Комнатные растения для вашего дома"
+                       FontSize="15" Foreground="#666" Margin="0,0,0,20"/>
+
+            
+            <Border CornerRadius="12" ClipToBounds="True" Margin="0,0,0,20">
+                <Image Source="Images/image3.jpeg" Height="220" Stretch="UniformToFill"/>
+            </Border>
+
+            
+            <TextBlock Text="О магазине"
+                       FontSize="20" FontWeight="SemiBold"
+                       Foreground="#2E7D32" Margin="0,0,0,10"/>
+
+            <TextBlock TextWrapping="Wrap" FontSize="14" LineHeight="22"
+                       Foreground="#333" Margin="0,0,0,12"
+                       Text="Наш магазин предлагает комнатные растения и горшки. В каталоге можно выбрать товар, добавить в корзину и собрать комплект в конструкторе: растение и подходящий по диаметру горшок."/>
+
+            <TextBlock TextWrapping="Wrap" FontSize="14" LineHeight="22"
+                       Foreground="#333" Margin="0,0,0,20"
+                       Text="Оформление заказа — самовывоз или доставка. В профиле хранятся ваши данные и история заказов."/>
+
+            
+            <Border CornerRadius="12" ClipToBounds="True" Margin="0,0,0,20">
+                <Image Source="Images/image6.jpeg" Height="180" Stretch="UniformToFill"/>
+            </Border>
+
+            <TextBlock Text="Почему удобно"
+                       FontSize="18" FontWeight="SemiBold"
+                       Foreground="#2E7D32" Margin="0,0,0,10"/>
+
+            <TextBlock FontSize="14" Margin="0,0,0,6" Text="• Каталог растений и горшков"/>
+            <TextBlock FontSize="14" Margin="0,0,0,6" Text="• Конструктор комплекта в корзине"/>
+            <TextBlock FontSize="14" Margin="0,0,0,6" Text="• Заказ с выбором способа получения"/>
+            <TextBlock FontSize="14" Margin="0,0,0,20" Text="• Личный профиль и история заказов"/>
+
+            
+            <Border CornerRadius="12" ClipToBounds="True" Margin="0,0,0,10">
+                <Image Source="Images/image.jpeg" Height="180" Stretch="UniformToFill"/>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
