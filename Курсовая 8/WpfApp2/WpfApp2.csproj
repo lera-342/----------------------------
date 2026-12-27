@@ -1,0 +1,110 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\aloe.png" />
+    <None Remove="Images\aloe_constructor.png" />
+    <None Remove="Images\coricpl_pot.png" />
+    <None Remove="Images\denezhn.png" />
+    <None Remove="Images\denezhn_constructor.png" />
+    <None Remove="Images\golub_pot.png" />
+    <None Remove="Images\image.jpeg" />
+    <None Remove="Images\image2.jpeg" />
+    <None Remove="Images\image3.jpeg" />
+    <None Remove="Images\image4.jpeg" />
+    <None Remove="Images\image5.png" />
+    <None Remove="Images\image6.jpeg" />
+    <None Remove="Images\kaktus.png" />
+    <None Remove="Images\kaktus_top.png" />
+    <None Remove="Images\koric_pot.png" />
+    <None Remove="Images\monstera.jpg" />
+    <None Remove="Images\monstera_constructor.png" />
+    <None Remove="Images\orang_pot.png" />
+    <None Remove="Images\palma.png" />
+    <None Remove="Images\palma_constructor.png" />
+    <None Remove="Images\pot_fioletovyu.png" />
+    <None Remove="Images\rozov_pot.png" />
+    <None Remove="Images\seryupl_pot.png" />
+    <None Remove="Images\singonium.jpeg" />
+    <None Remove="Images\singonium_constructor.png" />
+    <None Remove="Images\streliz.png" />
+    <None Remove="Images\streliz_constructor.png" />
+    <None Remove="Images\white_ceramic.jpg" />
+    <None Remove="Images\zamiok.png" />
+    <None Remove="Images\zamiok_constructor.png" />
+    <None Remove="photo_2.png" />
+    <None Remove="shopping-cart %281%29.png" />
+    <None Remove="user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LiveCharts" Version="0.9.7" />
+    <PackageReference Include="LiveCharts.Wpf" Version="0.9.7" />
+    <PackageReference Include="MaterialDesignThemes" Version="5.4.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.11">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+    <PackageReference Include="Ninject" Version="3.3.6" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BLL\BLL.csproj" />
+    <ProjectReference Include="..\Interfaces\Interfaces.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\aloe.png" />
+    <Resource Include="Images\aloe_constructor.png" />
+    <Resource Include="Images\coricpl_pot.png" />
+    <Resource Include="Images\denezhn.png" />
+    <Resource Include="Images\denezhn_constructor.png" />
+    <Resource Include="Images\golub_pot.png" />
+    <Resource Include="Images\image.jpeg" />
+    <Resource Include="Images\image2.jpeg" />
+    <Resource Include="Images\image3.jpeg" />
+    <Resource Include="Images\image4.jpeg" />
+    <Resource Include="Images\image5.png" />
+    <Resource Include="Images\image6.jpeg" />
+    <Resource Include="Images\kaktus.png" />
+    <Resource Include="Images\kaktus_top.png" />
+    <Resource Include="Images\koric_pot.png" />
+    <Resource Include="Images\monstera.jpg" />
+    <Resource Include="Images\monstera_constructor.png" />
+    <Resource Include="Images\orang_pot.png" />
+    <Resource Include="Images\palma.png" />
+    <Resource Include="Images\palma_constructor.png" />
+    <Resource Include="Images\pot_fioletovyu.png" />
+    <Resource Include="Images\rozov_pot.png" />
+    <Resource Include="Images\seryupl_pot.png" />
+    <Resource Include="Images\singonium.jpeg" />
+    <Resource Include="Images\singonium_constructor.png" />
+    <Resource Include="Images\streliz.png" />
+    <Resource Include="Images\streliz_constructor.png" />
+    <Resource Include="Images\white_ceramic.jpg" />
+    <Resource Include="Images\zamiok.png" />
+    <Resource Include="Images\zamiok_constructor.png" />
+    <Resource Include="photo_2.png" />
+    <Resource Include="shopping-cart (1).png" />
+    <Resource Include="user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="map.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
